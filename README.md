@@ -12,7 +12,7 @@ install and run it from a checkout:
 ```bash
 git clone https://github.com/rogerchappel/promptlintel.git
 cd promptlintel
-npm install
+npm ci
 npm run build
 node dist/cli.js scan examples/fixtures --fail-on high
 ```
